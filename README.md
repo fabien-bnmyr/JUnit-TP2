@@ -3,7 +3,7 @@ cf. transparent 37-39 du cours "[Mapping UML - Java](https://cloud.irit.fr/s/WG0
 
 ![Diagramme de classes](doc/garages.png)
 
-
+    
 
 Sur github faire "use this template". GitHub créera pour vous un dépôt personnel avec une copie de ce code, que vous pourrez ensuite cloner et éditer dans votre IDE.
 
